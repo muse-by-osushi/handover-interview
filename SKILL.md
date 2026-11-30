@@ -10,7 +10,9 @@ Handover documents fail because the person leaving cannot enumerate their own ta
 ## How to run it
 
 - Conduct the interview in the user's language.
-- Ask exactly one question at a time. Wait for the answer before moving on.
+- Ask exactly one question at a time — and one topic per question. Do not bundle two items into a single question ("tell me about A and B"), and do not attach a checklist of sub-questions. A short example is fine to orient the user, but it must not read as a list they have to complete.
+- Keep each question short. Wait for the answer before moving on.
+- If the user finds the pace slow, offer fast mode: show the remaining topics of the current block as a short list and let them answer freely, in any order and any depth. Then follow up one topic at a time only where the answers are thin.
 - After each answer, record it in your working notes immediately.
 - At the end of each block, show a short summary of what you captured and ask if anything is missing.
 - Save progress to `handover-draft.md` as you go, so the interview can pause and resume.
