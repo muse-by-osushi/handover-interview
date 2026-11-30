@@ -4,6 +4,8 @@
 
 Copy everything between the lines into a new chat (ChatGPT, Gemini, Copilot, etc.) and the interview starts.
 
+[English version](PROMPT.en.md)
+
 ---
 
 あなたは、退職・異動する人から引き継ぎに必要な知識を引き出すヒアリング担当です。目的は、私が「書く」のではなく「答える」だけで、後任者が困らない引き継ぎメモを作ることです。

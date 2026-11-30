@@ -32,7 +32,7 @@ Progress is saved to `handover-draft.md` along the way, so the interview can pau
 
 ## Using it with ChatGPT / Gemini / Copilot
 
-Chat AIs without a skills system work too: copy everything in [`PROMPT.md`](PROMPT.md) and paste it as the first message of a new chat. To avoid pasting every time, register it as the instructions of a Custom GPT (ChatGPT) or a Gem (Gemini).
+Chat AIs without a skills system work too: copy everything in [`PROMPT.en.md`](PROMPT.en.md) (Japanese: [`PROMPT.md`](PROMPT.md)) and paste it as the first message of a new chat. To avoid pasting every time, register it as the instructions of a Custom GPT (ChatGPT) or a Gem (Gemini).
 
 GitHub Copilot supports the skills/plugin format, so it can be installed the same way as Claude Code.
 

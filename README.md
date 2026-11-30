@@ -27,7 +27,7 @@ Handover fails because tacit knowledge cannot be listed by its owner, and succes
 
 ## ChatGPT / Gemini / Copilot で使う場合
 
-スキル形式に対応していないチャットAIでも使えます。[`PROMPT.md`](PROMPT.md) の内容を全部コピーして、新しいチャットの最初のメッセージに貼るだけです。毎回貼るのが面倒なら、カスタムGPT（ChatGPT）やGem（Gemini）の指示文として登録しておくと、呼び出すだけで始まります。
+スキル形式に対応していないチャットAIでも使えます。[`PROMPT.md`](PROMPT.md)（英語版は [`PROMPT.en.md`](PROMPT.en.md)）の内容を全部コピーして、新しいチャットの最初のメッセージに貼るだけです。毎回貼るのが面倒なら、カスタムGPT（ChatGPT）やGem（Gemini）の指示文として登録しておくと、呼び出すだけで始まります。
 
 なお GitHub Copilot はスキル／プラグイン形式に対応しているため、Claude Codeと同様の形で導入できます。
 
