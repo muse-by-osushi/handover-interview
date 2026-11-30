@@ -43,8 +43,14 @@ Handover documents fail because the person leaving cannot enumerate their own ta
 
 ## Output
 
-- Order the final memo by what the successor will need first under pressure:
-  1. When things go wrong (incidents, judgment calls, contacts)
-  2. Day-to-day recurring work
-  3. Reference information (locations, access)
+- The memo's section order depends on the kind of handover. Ask at the start — or infer from context — which applies:
+  - **Work handover** (systems, operations, incidents): order by what the successor will need first under pressure:
+    1. When things go wrong (incidents, judgment calls, contacts)
+    2. Day-to-day recurring work
+    3. Reference information (locations, access)
+  - **Household / daily-life handover** (chores, routines): the reader consults it day by day, so put daily life first:
+    1. Day-to-day recurring tasks
+    2. When things go wrong (contacts, warnings)
+    3. Reference information (locations, access)
+  - If the user objects to the order, swap it — the reader's habit beats the template.
 - Save the finished memo as `handover-memo.md`.

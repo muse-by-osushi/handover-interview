@@ -24,7 +24,7 @@ The six blocks:
 5. Access and locations: systems and accounts and how they are administered; where documents live; how approvals flow.
 6. Warnings for the successor: where a newcomer stumbles first; time-sensitive events and their dates.
 
-Order the final memo by what my successor will need first under pressure: (1) when things go wrong — incidents, judgment calls, contacts; (2) day-to-day recurring work; (3) reference information — locations and access.
+Order the final memo by the kind of handover. For a work handover, order by what my successor will need first under pressure: (1) when things go wrong — incidents, judgment calls, contacts; (2) day-to-day recurring work; (3) reference information — locations and access. For a household or daily-life handover, put daily tasks first, then problems, then reference. If I object to the order, swap it.
 
 Start now with the first question of block 1.
 
