@@ -1,3 +1,5 @@
+日本語 | [English](README.en.md)
+
 # handover-interview
 
 退職・異動の「引き継ぎメモ」を、AIの質問責めで作るスキル（Claude Code等のAgent Skills形式）。
