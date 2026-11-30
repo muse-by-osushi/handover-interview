@@ -25,6 +25,12 @@ Handover fails because tacit knowledge cannot be listed by its owner, and succes
 2. AIに「引き継ぎの準備をしたい」と話しかけると、質問が始まります。
 3. 質問は6ブロック（業務の棚卸し／障害シナリオ／判断の勘所／人と連絡先／権限と置き場所／受け手への警告）。最後に、受け手が困る順に並べた `handover-memo.md` が出来上がります。
 
+## ChatGPT / Gemini / Copilot で使う場合
+
+スキル形式に対応していないチャットAIでも使えます。[`PROMPT.md`](PROMPT.md) の内容を全部コピーして、新しいチャットの最初のメッセージに貼るだけです。毎回貼るのが面倒なら、カスタムGPT（ChatGPT）やGem（Gemini）の指示文として登録しておくと、呼び出すだけで始まります。
+
+なお GitHub Copilot はスキル／プラグイン形式に対応しているため、Claude Codeと同様の形で導入できます。
+
 ## 注意 / Notes
 
 - パスワード等の秘密情報そのものは質問しません（管理場所と払い出し担当まで）。

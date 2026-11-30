@@ -30,6 +30,12 @@ This skill replaces *writing* with *answering*. The AI does not get tired of ask
 
 Progress is saved to `handover-draft.md` along the way, so the interview can pause and resume.
 
+## Using it with ChatGPT / Gemini / Copilot
+
+Chat AIs without a skills system work too: copy everything in [`PROMPT.md`](PROMPT.md) and paste it as the first message of a new chat. To avoid pasting every time, register it as the instructions of a Custom GPT (ChatGPT) or a Gem (Gemini).
+
+GitHub Copilot supports the skills/plugin format, so it can be installed the same way as Claude Code.
+
 ## Notes
 
 - The skill never asks for passwords or secrets themselves — only where they are managed and who issues them.
